@@ -16,10 +16,6 @@ A plain static site with no build step. GitHub Pages publishes whatever is on th
 | `assets/` | Portrait, proof screenshots, testimonials, client video. |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are. |
 
-## Still to add
-
-- `assets/client-video.mp4`, the client video testimonial in Results. Until it is added, the player shows its first frame but doesn't play.
-
 ## Changing the site
 
 Edit the files, commit and push to `main`. The live site updates within a minute or two.
